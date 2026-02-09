@@ -68,3 +68,14 @@ header {
   height: auto;
   object-fit: cover;
 }
+
+.client {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 40px 80px;
+}
+
+.client img {
+  height: 60px;
+}
