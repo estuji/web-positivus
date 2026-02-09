@@ -1,0 +1,70 @@
+/* NAVBAR */
+header {
+  padding: 20px;
+  position: sticky;
+  top: 0;
+  z-index: 1000;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+.nav-link {
+  display: flex;
+  gap: 80px;
+  margin-right: 40px;
+  font-size: 20px;
+}
+
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.logo {
+  position: sticky;
+  margin: 0px 68px;
+  width: 219px;
+}
+
+/* BUTTON */
+.btn-navbar {
+  font-size: 20px;
+  padding: 20px 50px;
+  border: 1px solid black;
+  border-radius: 15px;
+  margin-right: 80px;
+}
+
+/* HERO */
+.hero {
+  display: flex;
+  padding: 60px 80px 100px;
+  justify-content: space-between;
+  align-items: center;
+  gap: 40px;
+}
+
+@font-face {
+  font-family: "spacemono";
+  src: url(font/SpaceMono-Regular.ttf);
+}
+.hero-text {
+  font-size: 30px;
+  margin-bottom: 20px;
+  font-family: "spacemono", SpaceMono-Reguler;
+  flex: 1;
+  padding: 0px;
+}
+
+.hero-image {
+  flex: 1;
+  display: flex;
+  justify-content: flex-end;
+}
+
+.hero-image img {
+  width: 300%;
+  max-width: 700px;
+  height: auto;
+  object-fit: cover;
+}
